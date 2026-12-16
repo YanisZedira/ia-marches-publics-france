@@ -1,0 +1,13 @@
+{
+  "title": "L'IA dans les marchés publics en France (2023-2026) : consultations publiées au BOAMP",
+  "upload_type": "dataset",
+  "description": "<p>165 consultations publiques portant sur l'intelligence artificielle, publiées au BOAMP du 1er janvier au 15 décembre de 2023 à 2026, dédoublonnées et classées par catégorie (études et conseil, formation, logiciels, chatbots et IA générative, vision) et par type d'acheteur. La part de l'IA dans les avis de marché passe de 2,5 à 7,5 pour 10 000 avis entre 2023 et 2026.</p><p>Étude complète : <a href=\"https://yz-automation.fr/etude-ia-marches-publics-2026\">https://yz-automation.fr/etude-ia-marches-publics-2026</a> (YZ Automation, agence d'automatisation IA à Paris).</p>",
+  "creators": [{ "name": "Zedira, Yanis", "affiliation": "YZ Automation" }],
+  "license": "etalab-2.0",
+  "language": "fra",
+  "keywords": ["marchés publics", "intelligence artificielle", "BOAMP", "commande publique", "open data", "France"],
+  "related_identifiers": [
+    { "identifier": "https://yz-automation.fr/etude-ia-marches-publics-2026", "relation": "isSupplementTo", "resource_type": "publication-report" },
+    { "identifier": "https://boamp-datadila.opendatasoft.com/explore/dataset/boamp/", "relation": "isDerivedFrom", "resource_type": "dataset" }
+  ]
+}
