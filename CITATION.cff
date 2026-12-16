@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: "L'IA dans les marchés publics en France (2023-2026)"
+message: "Pour citer ce jeu de données, merci d'utiliser les métadonnées ci-dessous."
+type: dataset
+authors:
+  - family-names: Zedira
+    given-names: Yanis
+    affiliation: YZ Automation
+date-released: 2026-12-16
+url: "https://yz-automation.fr/etude-ia-marches-publics-2026"
+repository-code: "https://github.com/YanisZedira/ia-marches-publics-france"
+license: etalab-2.0
+keywords: [marchés publics, intelligence artificielle, BOAMP, open data, commande publique]
